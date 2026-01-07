@@ -1,3 +1,4 @@
+Maintained as part of a personal IAM knowledge portfolio.
 # sailpoint-identityiq-rule-patterns
 Enterprise SailPoint IdentityIQ rule patterns and IAM automation examples
 SailPoint IdentityIQ Rule Patterns
